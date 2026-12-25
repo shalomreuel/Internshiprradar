@@ -1,4 +1,4 @@
-# AI internship opportunities — 2026-12-24
+# AI internship opportunities — 2026-12-25
 
 Found **0** matching listings.
 
